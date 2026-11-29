@@ -16,7 +16,9 @@
 * {
   box-sizing: border-box;
 }
-
+* {
+  -webkit-tap-highlight-color: transparent;
+}
 body {
   margin: 0;
   background: var(--paper);
@@ -152,7 +154,7 @@ a {
 /* Uiverse.io  */
 .Btn-Container {
   display: flex;
-  width: 170px;
+  width: 130px;
   height: fit-content;
   background-color: #1d2129;
   border-radius: 40px;
@@ -163,8 +165,8 @@ a {
   cursor: pointer;
 }
 .icon-Container {
-  width: 45px;
-  height: 45px;
+  width: 35px;
+  height: 35px;
   background-color: #f59aff;
   display: flex;
   align-items: center;
@@ -173,14 +175,14 @@ a {
   border: 3px solid #1d2129;
 }
 .text {
-  width: calc(170px - 45px);
+width: calc(130px - 35px);
   height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
   color: white;
-  font-size: 1.1em;
-  letter-spacing: 1.2px;
+font-size: 0.85em;          /* was 1.1em */
+  letter-spacing: 1px;
 }
 .icon-Container svg {
   transition-duration: 1.5s;

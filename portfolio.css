@@ -167,6 +167,7 @@ a {
 .icon-Container {
   width: 35px;
   height: 35px;
+  flex-shrink:0 ;
   background-color: #f59aff;
   display: flex;
   align-items: center;
@@ -226,12 +227,14 @@ font-size: 0.85em;          /* was 1.1em */
 
     
 .github-section{
+  margin:0 auto;
   padding:24px;
   text-align:center;
     height: auto;
 }
 
   .github-chart img {
+    
     min-width: 55%;
     max-width:100% ;
     height: auto;

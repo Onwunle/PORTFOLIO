@@ -225,17 +225,17 @@ font-size: 0.85em;          /* was 1.1em */
     max-width: 280px;
   }
 
-    
-.github-section{
-  margin:0 auto;
-  padding:24px;
-  text-align:center;
-    height: auto;
+
+  .github-section {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 24px;
 }
 
-  .github-chart img {
-    
-    min-width: 55%;
-    max-width:100% ;
-    height: auto;
-  }
+.github-chart img {
+  max-width: 100%;
+  height: auto;
+}
+  
+
+
